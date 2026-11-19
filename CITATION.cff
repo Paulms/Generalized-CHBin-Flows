@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "GBin-CH: reproducibility code for the generalized Cahn-Hilliard-Bingham model"
+type: software
+license: MIT
+authors:
+  - family-names: González-Andrade
+    given-names: Sergio
+    affiliation: "MODEMAT Research Center in Mathematical Modeling and Optimization, Ecuador"
+  - family-names: Méndez Silva
+    given-names: Paul E.
+    affiliation: "Departamento de Matemática, Escuela Politécnica Nacional, Quito, Ecuador"
+keywords:
+  - Cahn-Hilliard
+  - Bingham
+  - viscoplastic fluids
+  - phase separation
+  - finite element method
+  - FEniCSx
+preferred-citation:
+  type: article
+  title: "A generalized Cahn-Hilliard-Bingham model for phase separation in viscoplastic fluids with variable rheological parameters"
+  authors:
+    - family-names: González-Andrade
+      given-names: Sergio
+    - family-names: Méndez Silva
+      given-names: Paul E.
+  journal: "Journal of Non-Newtonian Fluid Mechanics"
+  volume: 350
+  start: 105651
+  year: 2026
+  doi: "10.1016/j.jnnfm.2026.105651"
