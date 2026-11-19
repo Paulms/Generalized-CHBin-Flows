@@ -72,7 +72,7 @@ Run the commands from `experiments/`. Outputs go to `--out` (default `results/`)
 - `<name>.csv`: step, t, energy, energy_total (adds the gravity potential), mass, max|u|, min/max φ.
 
 | Paper | Command |
-|---|---|---|
+|---|---|
 | Table 1 (space) | `python convergence.py space` | 
 | Table 2 (time) | `python convergence.py time` | 
 | Shape relaxation, GCHBin / GCHNS snapshots | `python shape_relaxation.py --variant gchbin` (resp. `gchns`) | 
